@@ -1,0 +1,29 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: #ffc3e4;
+}
+
+.titulo{
+    color:#ef2dc5;
+    padding: 10px;
+    font-size: 70px;
+    margin-block: 50px;
+    text-align: center;
+}
+.texto{
+    color: #a90786;
+    padding: 40px;
+    font-size: 30px;
+    margin-block: 50px;
+    text-align: center;
+}
+.danca{
+    width: 480px;
+}
+.teatro{
+    width: 400px;
+}
