@@ -1,0 +1,62 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background: url(../img/grecia1.jpg.webp);
+    height: 100dvh;
+    background-size: 100% 90%;
+    background-repeat: no-repeat;
+
+}
+.retangulo{
+   display:flex;
+   width: 50vw;
+   flex-direction: column;
+   gap: 10px;
+   align-items: center;
+   justify-content: center;
+   padding-top: 250px;
+}
+.tour{
+    font-family:Georgia, 'Times New Roman', Times, serif;
+    font-weight:900;
+    font-size: 35px;
+    display: flex;
+    width: 300px;
+    height: 100px;
+    justify-content:center;
+    background-color: #ffffff;
+    border-radius: 10px;
+    align-items:center;
+    padding:60px;
+
+}
+.textoPre{
+    background-color:#ffffff ;
+    width: fit-content;/*faz a caixa se ajustar ao tamanho do texto.*/
+    border-radius: 10px;
+    font-family:cursive;
+    font-size: 17px;
+    display: block;
+    height: 60px;
+    justify-content:center;
+    background: rgba(255, 255, 255, 0.8);
+    padding-left: 20px;
+    
+}
+.botao{
+    width: 60px;
+     margin-top:-50px;
+     margin-left: 200px;
+     display: flex; 
+     align-items: center; 
+     gap: 20px;
+
+    
+}
+.partir{
+    font-size: 15px;
+}
+
